@@ -1,0 +1,6 @@
+public enum Department {
+    SOFTWARE_ENGINEERING,
+    COMPUTER_SCIENCE,
+    ELECTRICAL,
+    BUSINESS
+}
